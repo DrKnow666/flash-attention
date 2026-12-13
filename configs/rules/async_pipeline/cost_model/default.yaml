@@ -1,0 +1,10 @@
+# 解析代价模型参数
+# 流水深度 → 加载/计算重叠效率：
+#   num_stages=1 无重叠（同步等待 HBM），=2 双缓冲部分重叠，≥3 深流水几乎完全掩盖 IO
+overlap_efficiency:
+  1: 0.60
+  2: 0.85
+  3: 0.92
+  4: 0.95
+launch_overhead_us: 6.0        # kernel 启动与 grid 调度开销（微秒）
+min_utilization: 0.35          # 块数不足以填满 GPU 时的利用率下限

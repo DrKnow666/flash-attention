@@ -1,0 +1,7 @@
+# 候选参数范围（搜索空间）：分块参数 × 流水参数 × 调度策略
+block_d: [64, 128]          # 按 head_dim 自动选不小于它的最小候选
+block_m: [32, 64, 128]      # Q 块大小
+block_n: [32, 64, 128]      # K/V 块大小
+num_stages: [1, 2, 3, 4]    # 软件流水深度（cp.async 重叠加载与计算）
+num_warps: [4, 8]           # 每 CTA 的 warp 数
+schedule: [dynamic, persistent]   # 调度策略：dynamic=每块一个 CTA / persistent=固定 CTA 池循环取块

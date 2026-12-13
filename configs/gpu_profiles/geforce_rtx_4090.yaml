@@ -1,0 +1,12 @@
+# GPU 硬件参数配置：NVIDIA GeForce RTX 4090（Ada Lovelace, sm_89）
+# 说明：torch 能实测的字段（name/sm_count/max_threads_per_sm 等）以实测为准，
+#       本文件用于补充 torch 拿不到的常量。
+name: NVIDIA GeForce RTX 4090
+compute_capability: "8.9"
+sm_count: 128                    # SM 数量
+smem_per_sm_bytes: 102400        # 每 SM 可用共享内存（100 KiB）
+max_threads_per_sm: 1536         # 每 SM 最大线程数（48 warps）
+warp_size: 32
+hbm_gbps: 1008.0                 # HBM 带宽（GB/s，24 GB GDDR6X）
+fp16_tflops: 165.0               # 稠密 FP16 峰值算力（TFLOPS，无稀疏加速）
+l2_mb: 72                        # L2 缓存

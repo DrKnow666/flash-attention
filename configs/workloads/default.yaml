@@ -1,0 +1,7 @@
+# 默认负载形状配置（创新点2 的输入之一）
+batch: 4
+heads: 32
+seq_len: 2048
+head_dim: 64
+causal: true           # 因果掩码（GPT 风格自回归注意力）
+dtype: float16

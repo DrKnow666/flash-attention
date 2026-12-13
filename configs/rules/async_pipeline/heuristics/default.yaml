@@ -1,0 +1,4 @@
+# 启发式规则参数：候选剪枝阈值
+smem_budget_fraction: 0.95     # SRAM 占用不得超过每 SM 上限的 95%
+min_tile_per_warp: 16          # BLOCK_M × BLOCK_N 至少覆盖 16 × num_warps 个元素
+causal_prefer_square: false    # true 时 causal 负载只保留方形分块（三角网格浪费最少）
